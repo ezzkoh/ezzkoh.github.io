@@ -48,3 +48,5 @@ case'like-button':s.innerHTML='<div style="text-align:center">'+b('♡')+'<p cla
 case'learn-more-hover':s.innerHTML='<a href="/principles.html" style="font:600 24px Space Grotesk;border-bottom:1px solid #617b3c;padding-bottom:8px">Learn more <span id="arrow" style="color:#c6f36a;display:inline-block;transition:.2s">↗</span></a>';{let a=s.querySelector('a');a.onmouseenter=()=>s.querySelector('#arrow').style.transform='translate(5px,-4px)';a.onmouseleave=()=>s.querySelector('#arrow').style.transform=''}break;
 case'checkbox-check':s.innerHTML='<label style="display:flex;gap:14px;align-items:center;font-size:17px"><input type="checkbox" style="width:24px;height:24px;accent-color:#c6f36a"> I’ve reviewed the details</label>';break;
 default:s.innerHTML=c}}
+
+if($('#stage')){const id=new URLSearchParams(location.search).get('id');const e=data.find(x=>x.id===id)||data[0];$('#side-title').textContent=e.name;$('#side-desc').textContent=e.hint;$('#effect-desc-copy').textContent=e.desc;}
